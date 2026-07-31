@@ -19,5 +19,3 @@ Interested in Data Analysis, Statistics, ML & AI
 
 ssheoon2001@gmail.com
 
----
-※ 위 표의 링크는 저장소 업로드 후 `https://github.com/본인아이디/저장소이름` 형태로 바꿔주세요.
